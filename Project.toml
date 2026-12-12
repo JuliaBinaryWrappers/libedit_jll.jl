@@ -1,0 +1,16 @@
+version = "3.1.20260512+0"
+name = "libedit_jll"
+uuid = "71cfde79-be26-579e-8844-455a9f1970cf"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+Ncurses_jll = "68e3532b-a499-55ff-9963-d1c0c0748b3a"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.6"
+JLLWrappers = "1.7.0"
+Artifacts = "< 0.0.1, 1"
+Ncurses_jll = "6.5.1"

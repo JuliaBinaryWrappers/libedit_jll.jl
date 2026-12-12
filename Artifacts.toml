@@ -1,0 +1,144 @@
+[[libedit]]
+arch = "aarch64"
+git-tree-sha1 = "ae24d450547cc220c7b63c7f4fd117dbdb467d18"
+os = "macos"
+
+    [[libedit.download]]
+    sha256 = "8bf55fbf9462976ddd6b30d90c2b641c9e2cf74eb56a5086514918ddb0d51d84"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-apple-darwin.tar.gz"
+[[libedit]]
+arch = "aarch64"
+git-tree-sha1 = "253e6acbe7d574a6b193fa8da6bb9271942cc32e"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "8df93cb5fc235e75134db77da75155b1272e2dcb6f0b1eb282a8d96fa838a47f"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-linux-gnu.tar.gz"
+[[libedit]]
+arch = "aarch64"
+git-tree-sha1 = "d3afdae46b8e6fa452af286ccfb63d7a2981bf1b"
+libc = "musl"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "2045373922706da39d822671994f8d6b8fdbbf19a60fb503802519b4e4cc0c40"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-linux-musl.tar.gz"
+[[libedit]]
+arch = "aarch64"
+git-tree-sha1 = "598dbcb7e1508af1cdc8dfa256f584d83af7b0c6"
+os = "freebsd"
+
+    [[libedit.download]]
+    sha256 = "79cd2b13d883d7e1f2e8e335aebbb9065feafe043a33386a8fff3fc18cb8e6fb"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-unknown-freebsd.tar.gz"
+[[libedit]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "f81b209c283545117ff8cdcd7048f9d4201b7e18"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "f0c16bba4653f9a7b9507dcab1bf44c3def52acafc89ee77f3544334b7a99252"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv6l-linux-gnueabihf.tar.gz"
+[[libedit]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "c40a8a01614c87fa3aabd3ff2a8a30b1e9f66490"
+libc = "musl"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "583aa24ebbdd8b8e636402368878e314193db683eed5af61469f72ea636224f7"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv6l-linux-musleabihf.tar.gz"
+[[libedit]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "6f86771f3199bfa4d6862c037af80d4f6b6abe37"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "3fd2b09cfe971f52477d1105135f7b35576a8af54e3fc3ac08ae29eb67263e45"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv7l-linux-gnueabihf.tar.gz"
+[[libedit]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "156be2f64ce0b5cea7af03225131932630114f86"
+libc = "musl"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "f47675e284f45c7234c68c7d40fa1faa939f96f6032200b55755ec4e8b00a31a"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv7l-linux-musleabihf.tar.gz"
+[[libedit]]
+arch = "i686"
+git-tree-sha1 = "8817f88d0ca58f7d6384b56965bc57ec953a5a21"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "c231d909c734fdba79e2a79ae5cdd5b1f42ae8ac75fc7ddc49e3baf9b99779ed"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.i686-linux-gnu.tar.gz"
+[[libedit]]
+arch = "i686"
+git-tree-sha1 = "0b50598c20a3936c1158c0f386c6b080ed844954"
+libc = "musl"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "3f8fedffd16103c2615e53a5061b211747b7b7a2995329fbcdea2074a83d2aa1"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.i686-linux-musl.tar.gz"
+[[libedit]]
+arch = "powerpc64le"
+git-tree-sha1 = "d072fe21dd20a4f0c6b069f7d6216c30c825908f"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "1c7c981989df24461b877a8117da1eadebb259d1ece5521b4edf63a7778e727f"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.powerpc64le-linux-gnu.tar.gz"
+[[libedit]]
+arch = "riscv64"
+git-tree-sha1 = "4c81e174f63f93e0fc78ed8e38959742c8a1d954"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "7648b3c3dcc52614007f98cda891ca15fc54cce0371444663d02600d2f467736"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.riscv64-linux-gnu.tar.gz"
+[[libedit]]
+arch = "x86_64"
+git-tree-sha1 = "5a9016cef2ca5b5e59eff7ff636bf10eec31a6d0"
+os = "macos"
+
+    [[libedit.download]]
+    sha256 = "f0551f7003cdc200d9f487cb2356e769c0b10f8d18a179496c6492fb245ce2a5"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-apple-darwin.tar.gz"
+[[libedit]]
+arch = "x86_64"
+git-tree-sha1 = "3e83851c06b98de4286acece4aa43a821fea84d6"
+libc = "glibc"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "0e8cfee0597f8ef99629f6acfe1fccc1e84ea1a196e04bfa5ff373d4256e2498"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-linux-gnu.tar.gz"
+[[libedit]]
+arch = "x86_64"
+git-tree-sha1 = "23c1137c6fb014592e75266f7c2c0adb21665dff"
+libc = "musl"
+os = "linux"
+
+    [[libedit.download]]
+    sha256 = "3c65cbe5ef176403694e0d6384700428932c76df4562415e61ef9be87c5b1a2f"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-linux-musl.tar.gz"
+[[libedit]]
+arch = "x86_64"
+git-tree-sha1 = "a181afe92b23a8febda4e32c442edda96df17453"
+os = "freebsd"
+
+    [[libedit.download]]
+    sha256 = "9eae74855222951412884fe60ea5f9e17f5c1fc451ce2130a2a0a1ceffacb3a4"
+    url = "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-unknown-freebsd.tar.gz"
